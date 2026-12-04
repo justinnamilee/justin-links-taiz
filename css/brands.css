@@ -7,7 +7,7 @@
 
 /* Brand Button Base Styles
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
-/* Only include brand-specific button styling here */
+
 .button,button {
   color:var(--button-text,#000000);
   background-color:var(--button-background,transparent);
@@ -17,6 +17,7 @@
 
 /* Global Button Hover Effect
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
+
 .button:hover,button:hover {
 	filter:brightness(90%);
 	transform:translateY(-1px);
@@ -24,8 +25,18 @@
 
 /* Button Icons
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
+
 .icon {
 	filter:var(--icon-filter,none);
+}
+
+/* Custom Brand Styles */
+
+/* XMRF */
+.button-xmrf {
+    --button-text: #d6d5ce;
+    --button-background: #191b1b;
+    --button-border: 1px solid #FFFFFF;
 }
 
 /* Brand-Specific Styles
